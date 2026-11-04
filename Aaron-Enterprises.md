@@ -1,5 +1,3 @@
-Welcome to the aaron-enterprises wiki!
-
 Industrial spare parts catalog site built with React 19, TypeScript, Vite 7 and Tailwind CSS 4, deployed to GitHub Pages.
 Local development
 
